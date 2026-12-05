@@ -275,3 +275,12 @@ After starting the local HTTP server, paste a test snippet into the editor and v
 - **Loop iteration cap**: `for` loops in `executeBlock()` are capped at `maxIter = 1000` to prevent infinite loops from freezing the browser tab.
 - **Unused `currentLine` field**: `MemorySnapshot::currentLine` is populated by `@@@<line>@@@` markers in C++ and exposed in `src/bindings.cpp`, but `app.js` does not currently highlight the active line in `#code-input`.
 - **Recompilation required for C++ changes**: Editing `src/*.cpp` or `src/*.h` has no effect in the browser until you rebuild `memory_engine.js` and `memory_engine.wasm`.
+
+---
+
+## Output & Screenshots
+
+### C++ Memory Visualizer — Stack & Heap Stepper
+Step-by-step C++ WebAssembly execution showing Call Stack (`main()`) and Heap allocations (`0x8000`, `0x8004`) with pointer arrows.
+
+![C++ Memory Visualizer — Stack & Heap Stepper](screenshots/output.png)
